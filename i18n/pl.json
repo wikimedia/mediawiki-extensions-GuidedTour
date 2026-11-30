@@ -4,6 +4,7 @@
 			"Chrumps",
 			"Dalis",
 			"Matma Rex",
+			"PanWor",
 			"Peter Bowman",
 			"Rail",
 			"Railfail536",
@@ -34,7 +35,7 @@
 	"guidedtour-tour-firstedit-preview-title": "{{GENDER:|Przejrzyj}} swoje zmiany (opcjonalne)",
 	"guidedtour-tour-firstedit-preview-description": "Naciśnięcie na „{{int:showpreview}}” pozwoli Ci obejrzeć wygląd strony po wprowadzeniu Twoich zmian. Nie zapomnij ich zapisać!",
 	"guidedtour-tour-firstedit-save-title": "Prawie gotowe!",
-	"guidedtour-tour-firstedit-save-description": "Gdy będziesz {{GENDER:|gotowy|gotowa}}, kliknij „{{int:publishchanges}}”, aby zmiany stały się widoczne dla każdego.",
+	"guidedtour-tour-firstedit-save-description": "Gdy {{GENDER:|gotowy|gotowa|uznasz, że możesz zaczynać}}, kliknij „{{int:publishchanges}}”, aby zmiany stały się widoczne dla każdego.",
 	"guidedtour-tour-firsteditve-edit-page-description": "{{GENDER:|Kliknij}} przycisk „$1”, aby dokonać zmian.",
 	"guidedtour-tour-firsteditve-edit-section-description": "Obok każdego nagłówka znajduje się przycisk „$1”, aby móc skupić się tylko na tej części.",
 	"guidedtour-tour-firsteditve-save-description": "Gdy skończysz, kliknięcie na „{{int:publishchanges}}” sprawi, że zmiany będą widoczne dla każdego."
