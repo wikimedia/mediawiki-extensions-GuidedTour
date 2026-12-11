@@ -1,0 +1,36 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"guidedtour-desc": "Parmete a łe pàjine de mostrar na vìxita guidà in na fenestreła par jutar łe nove utense",
+	"guidedtour-help-url": "Help:Guided tours",
+	"guidedtour-help-guider-url": "Help:Guided tours/guider",
+	"guidedtour-next-button": "Vanti",
+	"guidedtour-okay-button": "Va ben",
+	"guidedtour-back-button": "Indrìo",
+	"guidedtour-close-button": "Sara",
+	"guidedtour-tour-test-testing": "Prova in corso",
+	"guidedtour-tour-test-test-description": "Sta cua ła xe na prova de ła descrision. Lorem ipsum dolor sit!",
+	"guidedtour-tour-test-callouts": "Prova i recuadri de juto",
+	"guidedtour-tour-test-portal-description": "Sta cua ła xe ła pàjina {{int:portal}}.",
+	"guidedtour-tour-test-mediawiki-parse": "Prova de anałixi de’l wikitesto de MediaWiki",
+	"guidedtour-tour-test-wikitext-description": "Un recuadro de juto de na vìxita guidà so ła wiki el poł contenir wikitesto. Dòparało par crear un łigamento a ła [[{{MediaWiki:Guidedtour-help-url}}|documentasion de łe vìxite guidà]]. O, par exenpio, un [https://example.com łigamento esterno].",
+	"guidedtour-tour-test-description-page": "Prova łe pàjine de descrision de MediaWiki",
+	"guidedtour-tour-test-go-description-page": "Va a ła pàjina de descrision",
+	"guidedtour-tour-test-launch-tour": "Prova de avio de na vìxita guidà",
+	"guidedtour-tour-test-launch-tour-description": "I recuadri de juto i poł aviar altre vìxite guidà. Beło, no?",
+	"guidedtour-tour-test-launch-editing": "Àvia na vìxita guidà so come contribuir",
+	"guidedtour-tour-firstedit-edit-page-title": "{{GENDER:|Canbia}} tuta ła pàjina…",
+	"guidedtour-tour-firstedit-edit-page-description": "{{GENDER:|Fa clic}} so’l boton «$1» par far i to canbi.",
+	"guidedtour-tour-firstedit-edit-section-title": "O {{GENDER:|canbia}} na sesion",
+	"guidedtour-tour-firstedit-edit-section-description": "Par ogni sesion prinsipałe de na pàjina ghe xe i łigamenti «{{int:editsection}}», cussì te połi ocupar te soło de cueła parte.",
+	"guidedtour-tour-firstedit-preview-title": "{{GENDER:|Varda l’anteprima}} dei to canbi (facoltativo)",
+	"guidedtour-tour-firstedit-preview-description": "Fando clic so «{{int:showpreview}}» te połi vardar come che ła sarà ła pàjina co i to canbi. No desmentegarte de salvar!",
+	"guidedtour-tour-firstedit-save-title": "Te ga cuaxi finìo!",
+	"guidedtour-tour-firstedit-save-description": "Co te si pronto, fa clic so «{{int:publishchanges}}» par far vedar i to canbi a tuti.",
+	"guidedtour-tour-firsteditve-edit-page-description": "{{GENDER:|Fa clic}} so’l boton «$1» par far i to canbi.",
+	"guidedtour-tour-firsteditve-edit-section-description": "Par ogni sesion prinsipałe de na pàjina ghe xe i łigamenti «$1», cussì te połi ocupar te soło de cueła parte.",
+	"guidedtour-tour-firsteditve-save-description": "Co te si pronto, fa clic so «{{int:publishchanges}}» par far vedar i to canbi a tuti."
+}
