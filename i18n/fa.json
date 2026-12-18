@@ -7,7 +7,8 @@
 			"Ebrahim",
 			"Ebraminio",
 			"Omidh",
-			"Reza1615"
+			"Reza1615",
+			"LProfo"
 		]
 	},
 	"guidedtour-desc": "اجازه می‌دهند صفحه‌ها یک پاپ‌آپ راهنمای تور برای راهنمایی کاربران تازه فراهم کنند",
@@ -26,7 +27,7 @@
 	"guidedtour-tour-test-launch-tour": "آزمایش راه‌اندازی تور",
 	"guidedtour-tour-test-launch-tour-description": "راهنمایان می‌توانند تور‌های دیگری نیز اجرا کنند. خیلی جالب هست، نه؟",
 	"guidedtour-tour-test-launch-editing": "اجرای تور بر روی ویرایش",
-	"guidedtour-tour-firstedit-edit-page-title": "{{GENDER:|ویرایش}} تمام صفحه…",
+	"guidedtour-tour-firstedit-edit-page-title": "{{GENDER:|ویرایش}} کل صفحه…",
 	"guidedtour-tour-firstedit-edit-page-description": "برای ذخیرهٔ تغییراتتان بر روی دکمهٔ «$1» {{GENDER:|کلیک کنید}}.",
 	"guidedtour-tour-firstedit-edit-section-title": "یا {{GENDER:|ویرایش}} یک بخش",
 	"guidedtour-tour-firstedit-edit-section-description": "پیوندها «{{int:editsection}}» برای هر بحش اصلی در صفحه وجود دارد، پس شما می‌تواند فقط به آن بحش تمرکز کنید.",
