@@ -1,8 +1,36 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"guidedtour-close-button": "بند کرو"
+	"guidedtour-desc": "صفحیاں کوں نویں ورتݨ آلیاں دی مدد کیتے پاپ اپ رہنمائی دورہ ݙیوݨ دی اجازت ݙیندے",
+	"guidedtour-help-url": "Help:Guided tours",
+	"guidedtour-help-guider-url": "Help:Guided tours/guider",
+	"guidedtour-next-button": "اڳلا",
+	"guidedtour-okay-button": "ٹھیک ہے",
+	"guidedtour-back-button": "پچھوں",
+	"guidedtour-close-button": "بند کرو",
+	"guidedtour-tour-test-testing": "جانچ",
+	"guidedtour-tour-test-test-description": "ایہ وضاحت دی جانچ ہے۔ Lorem ipsum dolor sit!",
+	"guidedtour-tour-test-callouts": "جانچ کال آؤٹ",
+	"guidedtour-tour-test-portal-description": "ایہ {{int:portal}} صفحہ ہے۔",
+	"guidedtour-tour-test-mediawiki-parse": "جانچ MediaWiki پارس",
+	"guidedtour-tour-test-description-page": "جانچ MediaWiki وضاحت صفحے",
+	"guidedtour-tour-test-go-description-page": "وضاحت صفحے تے ونڄو",
+	"guidedtour-tour-test-launch-tour": "جانچ دورہ شروع کرݨ",
+	"guidedtour-tour-test-launch-tour-description": "رہنما ٻئے رہنمائی دورے شروع کر سڳدے ہن۔ ٻہوں شاندار، ہیں نا؟",
+	"guidedtour-tour-test-launch-editing": "سودھݨ تے دورہ شروع کرو",
+	"guidedtour-tour-firstedit-edit-page-title": "پورا صفحہ {{GENDER:|سودھو}}…",
+	"guidedtour-tour-firstedit-edit-page-description": "آپݨیاں تبدیلیاں کرݨ کیتے \"$1\" بٹن {{GENDER:|دباؤ}}۔",
+	"guidedtour-tour-firstedit-edit-section-title": "یا حصہ {{GENDER:|سودھو}}",
+	"guidedtour-tour-firstedit-edit-section-description": "صفحے دے ہر وݙے حصے کیتے \"{{int:editsection}}\" لنک ہن، تاں تساں صرف اوں حصے تے توجہ ݙے سڳدے او۔",
+	"guidedtour-tour-firstedit-preview-title": "آپݨیاں تبدیلیاں دا {{GENDER:|پیش منظر ݙیکھو}} (اختیاری)",
+	"guidedtour-tour-firstedit-preview-description": "\"{{int:showpreview}}\" تے کلک کرݨ نال تساں ڳول سڳدے او جو تہاڈیاں تبدیلیاں نال صفحہ کیویں لڳسی۔ بس سانبھݨا نہ بھلو!",
+	"guidedtour-tour-firstedit-save-title": "تساں تقریباً مکمل کر گھدا ہے!",
+	"guidedtour-tour-firstedit-save-description": "جݙاں تساں تیار ہووو، \"{{int:publishchanges}}\" دباوݨ نال تہاڈیاں تبدیلیاں ہر کہیں کیتے ݙسݨ لڳ ویسن۔",
+	"guidedtour-tour-firsteditve-edit-page-description": "آپݨیاں تبدیلیاں کرݨ کیتے \"$1\" بٹن {{GENDER:|دباؤ}}۔",
+	"guidedtour-tour-firsteditve-edit-section-description": "صفحے دے ہر وݙے حصے کیتے \"$1\" لنک ہن، تاں تساں صرف اوں حصے تے توجہ ݙے سڳدے ہو۔",
+	"guidedtour-tour-firsteditve-save-description": "جݙاں تساں تیار ہووو، \"{{int:publishchanges}}\" دباوݨ نال تہاڈیاں تبدیلیاں ہر کہیں کیتے ݙسݨ لڳ ویسن۔"
 }
