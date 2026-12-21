@@ -17,6 +17,7 @@
 	"guidedtour-tour-test-callouts": "جانچ کال آؤٹ",
 	"guidedtour-tour-test-portal-description": "ایہ {{int:portal}} صفحہ ہے۔",
 	"guidedtour-tour-test-mediawiki-parse": "جانچ MediaWiki پارس",
+	"guidedtour-tour-test-wikitext-description": "تہاݙے وکی تے ٹور وچ گائیڈر وکی متن رکھ سڳدے۔ اینکوں [[{{MediaWiki:Guidedtour-help-url}}|رہنما ٹوراں دی دستاویزات]] تے وکی لنک بݨاوݨ کیتے ورتو۔ یا مثال دے طور تے ہک [https://example.com بیرونی لنک]۔",
 	"guidedtour-tour-test-description-page": "جانچ MediaWiki وضاحت صفحے",
 	"guidedtour-tour-test-go-description-page": "وضاحت صفحے تے ونڄو",
 	"guidedtour-tour-test-launch-tour": "جانچ دورہ شروع کرݨ",
